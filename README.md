@@ -11,7 +11,7 @@
 ![Genre](https://img.shields.io/badge/Genre-Time_Management-orange?style=for-the-badge)
 
 <br>
-
+    
 **"Masak Cepat, Sajikan Tepat!"**
 <br>
 Game simulasi memasak *fast-paced* dengan visual estetik. Racik bahan (Ikan, Susu, Kucing?) sesuai pesanan sebelum waktu habis!
